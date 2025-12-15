@@ -6,6 +6,9 @@ from portfolio import Portfolio
 from utils import clean_text
 
 
+import os
+
+os.environ["USER_AGENT"] = "my-cold-email-app"
 def create_streamlit_app(llm, portfolio, clean_text):
     st.title("📧 Cold Mail Generator")
     url_input = st.text_input("Enter a URL:", value="https://jobs.nike.com/job/R-33460")
